@@ -1,0 +1,18 @@
+{
+  "name": "searcherries-plugin-marketplace",
+  "description": "Searcherries plugin for Grok Build.",
+  "owner": {
+    "name": "Searcherries"
+  },
+  "plugins": [
+    {
+      "name": "searcherries",
+      "description": "Connect Grok Build to your AI visibility and SEO data from Searcherries: how AI assistants answer your customers' questions, which competitors and sources they name, plus Google Search Console, Bing Webmaster Tools and GA4 AI-traffic data, with GEO workflows that turn the evidence into page changes. Sign in with your Searcherries account through the hosted OAuth MCP server; no API key needed.",
+      "category": "productivity",
+      "source": "./",
+      "homepage": "https://searcherries.com",
+      "keywords": ["searcherries", "ai visibility", "geo", "seo", "search console"],
+      "domains": ["searcherries.com", "app.searcherries.com"]
+    }
+  ]
+}
