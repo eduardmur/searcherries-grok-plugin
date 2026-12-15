@@ -29,7 +29,7 @@ Arguments come after the command or from the conversation, in this order: `proje
 Use the chosen period as `period` where it appears; the default is `last_30_days`.
 
 1. `get-project-summary(project_id, period)`. The visibility score, mentions by platform and their change against the previous period (`performance_comparison`), the named share and its delta (`answer_insights`), the top competitors and cited domains, connection health.
-2. `get-search-performance(project_id, source=google, period=30d, dataset=trends)` and the same with `source=bing`. Growing and falling queries, pages and countries between the two halves of the window.
+2. `get-search-performance(project_id, source=google, period=30d, dataset=trends)` and the same with `source=bing`. Growing and falling queries, pages and countries against the previous 30 days.
 3. `get-ai-traffic(project_id, period=365d, dataset=history)`. Monthly AI sessions per platform; compare the latest full month with the one before.
 4. `get-competitors(project_id, dataset=history, limit=3)`. Which competitors gained or lost visibility over the last months.
 5. `get-ai-answers(project_id, period, only_flagged=true, limit=10)`. New negative, drawback or off-topic answers worth a reaction.
